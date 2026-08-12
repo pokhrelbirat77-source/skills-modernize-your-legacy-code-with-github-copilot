@@ -1,0 +1,11 @@
+{
+  "name": "accounting-app",
+  "version": "1.0.0",
+  "description": "Node.js version of the legacy COBOL account management system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
